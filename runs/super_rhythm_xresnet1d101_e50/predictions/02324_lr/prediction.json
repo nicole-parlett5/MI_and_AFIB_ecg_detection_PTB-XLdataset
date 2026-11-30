@@ -1,0 +1,126 @@
+{
+  "input": "data/ptb-xl/records100/02000/02324_lr",
+  "input_fs": 100.0,
+  "resampled_to_100hz": false,
+  "run": "runs/super_rhythm_xresnet1d101_e50",
+  "checkpoint": "best.pt",
+  "labels_above_threshold": [
+    {
+      "label": "superdiagnostic:MI",
+      "probability": 0.9977259039878845
+    },
+    {
+      "label": "rhythm:SR",
+      "probability": 0.9671998023986816
+    },
+    {
+      "label": "superdiagnostic:CD",
+      "probability": 0.9060747027397156
+    }
+  ],
+  "all_classes": [
+    {
+      "label": "superdiagnostic:CD",
+      "probability": 0.9060747027397156,
+      "threshold": 0.4536619186401367,
+      "positive": true
+    },
+    {
+      "label": "superdiagnostic:HYP",
+      "probability": 0.06497714668512344,
+      "threshold": 0.5429266691207886,
+      "positive": false
+    },
+    {
+      "label": "superdiagnostic:MI",
+      "probability": 0.9977259039878845,
+      "threshold": 0.5262978672981262,
+      "positive": true
+    },
+    {
+      "label": "superdiagnostic:NORM",
+      "probability": 0.00091023079585284,
+      "threshold": 0.6597245931625366,
+      "positive": false
+    },
+    {
+      "label": "superdiagnostic:STTC",
+      "probability": 0.3304782807826996,
+      "threshold": 0.6332224011421204,
+      "positive": false
+    },
+    {
+      "label": "rhythm:AFIB",
+      "probability": 0.0010182671248912811,
+      "threshold": 0.8338591456413269,
+      "positive": false
+    },
+    {
+      "label": "rhythm:AFLT",
+      "probability": 6.3425477492273785e-06,
+      "threshold": 0.9654370546340942,
+      "positive": false
+    },
+    {
+      "label": "rhythm:BIGU",
+      "probability": 6.682100502075627e-05,
+      "threshold": 0.11737105995416641,
+      "positive": false
+    },
+    {
+      "label": "rhythm:PACE",
+      "probability": 0.00019443956261966377,
+      "threshold": 0.050669264048337936,
+      "positive": false
+    },
+    {
+      "label": "rhythm:PSVT",
+      "probability": 2.087903254732737e-07,
+      "threshold": 0.1382228434085846,
+      "positive": false
+    },
+    {
+      "label": "rhythm:SARRH",
+      "probability": 0.014586936682462692,
+      "threshold": 0.20114389061927795,
+      "positive": false
+    },
+    {
+      "label": "rhythm:SBRAD",
+      "probability": 0.016469519585371017,
+      "threshold": 0.6073199510574341,
+      "positive": false
+    },
+    {
+      "label": "rhythm:SR",
+      "probability": 0.9671998023986816,
+      "threshold": 0.7482200860977173,
+      "positive": true
+    },
+    {
+      "label": "rhythm:STACH",
+      "probability": 0.00013569898146670312,
+      "threshold": 0.7396489977836609,
+      "positive": false
+    },
+    {
+      "label": "rhythm:SVARR",
+      "probability": 0.0029706426430493593,
+      "threshold": 0.20923016965389252,
+      "positive": false
+    },
+    {
+      "label": "rhythm:SVTAC",
+      "probability": 2.320495923413546e-06,
+      "threshold": 0.19900184869766235,
+      "positive": false
+    },
+    {
+      "label": "rhythm:TRIGU",
+      "probability": 1.4876269233354833e-05,
+      "threshold": 0.0218050554394722,
+      "positive": false
+    }
+  ],
+  "note": "research model trained on PTB-XL; not for clinical use"
+}

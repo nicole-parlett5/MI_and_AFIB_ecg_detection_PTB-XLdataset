@@ -1,0 +1,20 @@
+task: superdiagnostic
+model: xresnet1d50
+model_kwargs: {}
+data_root: data/ptb-xl
+cache_dir: data/cache
+runs_dir: runs
+seed: 42
+device: auto
+# Benchmark training recipe (Strodthoff et al. 2020, fastai one-cycle)
+epochs: 50
+batch_size: 128
+lr: 0.01
+weight_decay: 0.01
+pct_start: 0.3
+# Train on random 2.5 s crops (250 samples); evaluate with sliding 2.5 s windows
+# (stride 125) over the full 1000-sample record, aggregated by max. Set
+# crop_len: null to train/evaluate on the full 10 s record instead.
+crop_len: 250
+eval_stride: 125
+eval_agg: max

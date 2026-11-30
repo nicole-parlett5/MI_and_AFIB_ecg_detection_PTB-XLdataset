@@ -1,0 +1,23 @@
+# Environment
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Data: download with scripts/download.sh (PTB-XL from PhysioNet); cache is rebuilt automatically
+data/
+
+# Model weights: too large for git (best.pt is 135 MB); publish via GitHub Releases instead
+*.pt
+*.pth
+
+# Runs: ignore everything except the reported run and the exploration plots
+runs/*
+!runs/.gitkeep
+!runs/explore/
+!runs/super_rhythm_xresnet1d101_e50/

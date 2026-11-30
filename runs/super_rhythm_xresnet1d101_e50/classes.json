@@ -1,0 +1,40 @@
+{
+  "classes": [
+    "superdiagnostic:CD",
+    "superdiagnostic:HYP",
+    "superdiagnostic:MI",
+    "superdiagnostic:NORM",
+    "superdiagnostic:STTC",
+    "rhythm:AFIB",
+    "rhythm:AFLT",
+    "rhythm:BIGU",
+    "rhythm:PACE",
+    "rhythm:PSVT",
+    "rhythm:SARRH",
+    "rhythm:SBRAD",
+    "rhythm:SR",
+    "rhythm:STACH",
+    "rhythm:SVARR",
+    "rhythm:SVTAC",
+    "rhythm:TRIGU"
+  ],
+  "group_of_class": [
+    "superdiagnostic",
+    "superdiagnostic",
+    "superdiagnostic",
+    "superdiagnostic",
+    "superdiagnostic",
+    "rhythm",
+    "rhythm",
+    "rhythm",
+    "rhythm",
+    "rhythm",
+    "rhythm",
+    "rhythm",
+    "rhythm",
+    "rhythm",
+    "rhythm",
+    "rhythm",
+    "rhythm"
+  ]
+}

@@ -1,0 +1,32 @@
+patient overlap check: train 15023, val 1941, test 1904 patients; shared: train/val 0, train/test 0, val/test 0
+
+fold 10 (test), checkpoint best.pt
+[all] n=2198  macro AUC 0.9489 (95% CI 0.9399-0.9562)  Fmax 0.8385 (95% CI 0.8300-0.8482)
+[superdiagnostic] n=2158  macro AUC 0.9301 (95% CI 0.9231-0.9365)  Fmax 0.8119 (95% CI 0.8018-0.8267)
+[rhythm] n=2098  macro AUC 0.9614 (95% CI 0.9488-0.9712)  Fmax 0.9133 (95% CI 0.9019-0.9244)
+bootstrap: 1000 resamples kept of 1394 drawn
+
+per class at fold-9 thresholds
+class                     AUC       AUC 95% CI     thr   sens   spec     F1   pos     n
+superdiagnostic:CD      0.922      0.907-0.936   0.454  0.720  0.957  0.772   496  2158
+superdiagnostic:HYP     0.910      0.892-0.927   0.543  0.679  0.924  0.610   262  2158
+superdiagnostic:MI      0.933      0.921-0.943   0.526  0.725  0.928  0.750   550  2158
+superdiagnostic:NORM    0.947      0.939-0.956   0.660  0.925  0.838  0.870   963  2158
+superdiagnostic:STTC    0.934      0.922-0.944   0.633  0.791  0.911  0.764   521  2158
+rhythm:AFIB             0.984      0.969-0.994   0.834  0.882  0.990  0.879   152  2098
+rhythm:AFLT             0.938      0.813-1.000   0.965  0.000  1.000  0.000     7  2098
+rhythm:BIGU             0.969      0.930-0.997   0.117  0.500  0.993  0.296     8  2098
+rhythm:PACE             0.986      0.970-0.998   0.051  0.786  0.995  0.733    28  2098
+rhythm:PSVT             0.999      0.996-1.000   0.138  1.000  0.996  0.308     2  2098
+rhythm:SARRH            0.907      0.881-0.932   0.201  0.429  0.968  0.379    77  2098
+rhythm:SBRAD            0.953      0.924-0.974   0.607  0.578  0.990  0.607    64  2098
+rhythm:SR               0.859      0.837-0.879   0.748  0.977  0.660  0.947  1674  2098
+rhythm:STACH            0.996      0.993-0.998   0.740  0.927  0.991  0.859    82  2098
+rhythm:SVARR            0.931      0.865-0.980   0.209  0.357  0.990  0.256    14  2098
+rhythm:SVTAC            0.993      0.989-0.996   0.199  0.000  0.995  0.000     3  2098
+rhythm:TRIGU            0.972      0.939-0.999   0.022  0.500  0.994  0.133     2  2098
+
+saved runs/super_rhythm_xresnet1d101_e50/metrics_test_best.json
+real 155.38
+user 53.30
+sys 10.24

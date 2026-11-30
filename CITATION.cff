@@ -1,0 +1,76 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite it as below, together with the PTB-XL
+  dataset and the benchmark paper listed under references.
+title: "Multi-label 12-lead ECG classifier on PTB-XL"
+type: software
+authors:
+  - given-names: Nicole
+    family-names: Parlett
+license: MIT
+date-released: "2026-11-29"
+keywords:
+  - ECG
+  - electrocardiography
+  - PTB-XL
+  - deep learning
+  - multi-label classification
+references:
+  - type: article
+    title: "Deep Learning for ECG Analysis: Benchmarks and Insights from PTB-XL"
+    authors:
+      - family-names: Strodthoff
+        given-names: Nils
+      - family-names: Wagner
+        given-names: Patrick
+      - family-names: Schaeffter
+        given-names: Tobias
+      - family-names: Samek
+        given-names: Wojciech
+    journal: "IEEE Journal of Biomedical and Health Informatics"
+    year: 2021
+    volume: 25
+    issue: 5
+    start: 1519
+    end: 1528
+    doi: 10.1109/JBHI.2020.3022989
+  - type: data
+    title: "PTB-XL, a large publicly available electrocardiography dataset (version 1.0.3)"
+    authors:
+      - family-names: Wagner
+        given-names: Patrick
+      - family-names: Strodthoff
+        given-names: Nils
+      - family-names: Bousseljot
+        given-names: R.
+      - family-names: Samek
+        given-names: Wojciech
+      - family-names: Schaeffter
+        given-names: Tobias
+    publisher:
+      name: PhysioNet
+    year: 2022
+    doi: 10.13026/kfzx-aw45
+    license: CC-BY-4.0
+  - type: article
+    title: "PTB-XL, a large publicly available electrocardiography dataset"
+    authors:
+      - family-names: Wagner
+        given-names: Patrick
+      - family-names: Strodthoff
+        given-names: Nils
+      - family-names: Bousseljot
+        given-names: R.-D.
+      - family-names: Kreiseler
+        given-names: D.
+      - family-names: Lunze
+        given-names: F. I.
+      - family-names: Samek
+        given-names: Wojciech
+      - family-names: Schaeffter
+        given-names: Tobias
+    journal: "Scientific Data"
+    year: 2020
+    volume: 7
+    start: 154
+    doi: 10.1038/s41597-020-0495-6

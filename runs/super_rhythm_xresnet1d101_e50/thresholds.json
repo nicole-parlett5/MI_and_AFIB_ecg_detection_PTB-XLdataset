@@ -1,0 +1,93 @@
+{
+  "fit_on": "fold 9 (validation)",
+  "checkpoint": "best.pt",
+  "epoch": 34,
+  "rule": "prob >= threshold",
+  "thresholds": {
+    "superdiagnostic:CD": {
+      "threshold": 0.4536619186401367,
+      "fit_f1": 0.7848898216159497,
+      "fit_n_pos": 495
+    },
+    "superdiagnostic:HYP": {
+      "threshold": 0.5429266691207886,
+      "fit_f1": 0.634228187919463,
+      "fit_n_pos": 268
+    },
+    "superdiagnostic:MI": {
+      "threshold": 0.5262978672981262,
+      "fit_f1": 0.7650375939849624,
+      "fit_n_pos": 540
+    },
+    "superdiagnostic:NORM": {
+      "threshold": 0.6597245931625366,
+      "fit_f1": 0.8652694610778443,
+      "fit_n_pos": 955
+    },
+    "superdiagnostic:STTC": {
+      "threshold": 0.6332224011421204,
+      "fit_f1": 0.7643312101910829,
+      "fit_n_pos": 528
+    },
+    "rhythm:AFIB": {
+      "threshold": 0.8338591456413269,
+      "fit_f1": 0.9180327868852459,
+      "fit_n_pos": 151
+    },
+    "rhythm:AFLT": {
+      "threshold": 0.9654370546340942,
+      "fit_f1": 0.8333333333333333,
+      "fit_n_pos": 7
+    },
+    "rhythm:BIGU": {
+      "threshold": 0.11737105995416641,
+      "fit_f1": 0.30769230769230765,
+      "fit_n_pos": 8
+    },
+    "rhythm:PACE": {
+      "threshold": 0.050669264048337936,
+      "fit_f1": 0.9152542372881356,
+      "fit_n_pos": 29
+    },
+    "rhythm:PSVT": {
+      "threshold": 0.1382228434085846,
+      "fit_f1": 0.4444444444444444,
+      "fit_n_pos": 3
+    },
+    "rhythm:SARRH": {
+      "threshold": 0.20114389061927795,
+      "fit_f1": 0.4470588235294118,
+      "fit_n_pos": 77
+    },
+    "rhythm:SBRAD": {
+      "threshold": 0.6073199510574341,
+      "fit_f1": 0.7580645161290323,
+      "fit_n_pos": 64
+    },
+    "rhythm:SR": {
+      "threshold": 0.7482200860977173,
+      "fit_f1": 0.9572550159930212,
+      "fit_n_pos": 1670
+    },
+    "rhythm:STACH": {
+      "threshold": 0.7396489977836609,
+      "fit_f1": 0.8351648351648352,
+      "fit_n_pos": 83
+    },
+    "rhythm:SVARR": {
+      "threshold": 0.20923016965389252,
+      "fit_f1": 0.3684210526315789,
+      "fit_n_pos": 15
+    },
+    "rhythm:SVTAC": {
+      "threshold": 0.19900184869766235,
+      "fit_f1": 0.6666666666666666,
+      "fit_n_pos": 3
+    },
+    "rhythm:TRIGU": {
+      "threshold": 0.0218050554394722,
+      "fit_f1": 0.25,
+      "fit_n_pos": 2
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "epoch": 34,
+  "all": {
+    "macro_auc": 0.956617600922119,
+    "fmax": 0.8448302415310033,
+    "fmax_threshold": 0.53,
+    "n": 2182
+  },
+  "per_class_auc": {
+    "superdiagnostic:CD": 0.932103488949962,
+    "superdiagnostic:HYP": 0.9188579048332008,
+    "superdiagnostic:MI": 0.9335025037217486,
+    "superdiagnostic:NORM": 0.9477600413045054,
+    "superdiagnostic:STTC": 0.9357514840057162,
+    "rhythm:AFIB": 0.9923634004062853,
+    "rhythm:AFLT": 0.9631527093596058,
+    "rhythm:BIGU": 0.968146274149034,
+    "rhythm:PACE": 0.9849448243829779,
+    "rhythm:PSVT": 0.9941869359033195,
+    "rhythm:SARRH": 0.9202147021624456,
+    "rhythm:SBRAD": 0.9656884442870632,
+    "rhythm:SR": 0.8894811938622754,
+    "rhythm:STACH": 0.992411762342366,
+    "rhythm:SVARR": 0.9289032456545147,
+    "rhythm:SVTAC": 0.999388098516139,
+    "rhythm:TRIGU": 0.9956422018348623
+  },
+  "superdiagnostic": {
+    "macro_auc": 0.9339618115980933,
+    "fmax": 0.8163821896068651,
+    "fmax_threshold": 0.44,
+    "n": 2146
+  },
+  "rhythm": {
+    "macro_auc": 0.9695354008410595,
+    "fmax": 0.9215817407448393,
+    "fmax_threshold": 0.56,
+    "n": 2100
+  }
+}

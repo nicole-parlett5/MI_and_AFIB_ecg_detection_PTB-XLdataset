@@ -1,0 +1,19 @@
+task:
+- superdiagnostic
+- rhythm
+model: xresnet1d101
+model_kwargs: {}
+data_root: data/ptb-xl
+cache_dir: data/cache
+runs_dir: runs
+seed: 42
+device: auto
+epochs: 50
+batch_size: 128
+lr: 0.01
+weight_decay: 0.01
+pct_start: 0.3
+crop_len: 250
+eval_stride: 125
+eval_agg: max
+source_config: configs/super_rhythm_xresnet1d101.yaml
